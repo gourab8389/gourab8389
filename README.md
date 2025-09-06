@@ -6,23 +6,6 @@
   </p>
 
   <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computer">
-
-  <div align="left">
-    <h2>🚀 Currently Working On</h2>
-    
-    - AI-based Projects
-    - Freelancing and Project Organization
-    
-    <h2>🎯 Featured Projects</h2>
-    
-    - Content Generator
-    - Innofusion 2.0 hackathon website
-    - Portfolio
-    
-    <h2>💬 Ask Me About</h2>
-    
-    JavaScript • React • Next.js • Java • DSA • DBMS • Operating Systems
-  </div>
 </div>
 
 <h2 align="center">🛠️ Tech Stack</h2>
