@@ -1,7 +1,7 @@
 <div align="center">
   <p align="center">
     <a href="mailto:deyg6988@gmail.com"><img src="https://img.shields.io/badge/Email-deyg6988%40gmail.com-blue?style=for-the-badge&logo=gmail"></a>
-    <a href="https://my-folio-delta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-View%20Work-green?style=for-the-badge&logo=vercel"></a>
+    <a href="https://gourabdev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-View%20Work-green?style=for-the-badge&logo=vercel"></a>
     <img src="https://komarev.com/ghpvc/?username=gourab8389&style=for-the-badge&color=blueviolet" alt="profile-views">
   </p>
 
@@ -11,7 +11,7 @@
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nextjs,typescript,java" /><br/>
+  <img src="https://skillicons.dev/icons?i=js,react,nextjs,typescript" /><br/>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,firebase" /><br/>
   <img src="https://skillicons.dev/icons?i=html,css,c,java" />
 </p>
