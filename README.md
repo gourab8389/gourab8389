@@ -34,9 +34,9 @@
 </p>
 
 <!-- GitHub Activity Graph -->
-<p align="center">
+<!-- <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gourab8389&theme=tokyo-night&hide_border=true" />
-</p>
+</p> -->
 
 <h2 align="center">🌐 Connect With Me</h2>
 
