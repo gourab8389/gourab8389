@@ -173,11 +173,3 @@ University of Engineering & Management, Kolkata · 2022–2026 · CGPA: 7.9/10
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=gourab8389&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" />
 
 </div>
-
-<div align="center">
-
-**Open to full-stack, backend, and software engineering opportunities.**
-
-[Portfolio](https://gourabdev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gourab-dey-1b2b8928a/) · [Email](mailto:deyg6988@gmail.com)
-
-</div>
